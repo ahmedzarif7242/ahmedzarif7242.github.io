@@ -730,7 +730,11 @@ html:not([data-theme]) .i-sun{display:none}
   .tool kbd{display:none}
   .tool{font-size:.6rem;padding:0 .6rem;letter-spacing:.08em}
 }
-@media (max-width:24rem){ .tool .lbl{display:none} }
+@media (max-width:30rem){
+  /* on a phone the brand keeps one line: the jump button becomes its icon */
+  .tool .lbl{display:none}
+  .tool{width:2.15rem;padding:0;justify-content:center}
+}
 
 /* a screenshot that should keep its own shape (the POS screen is wide) */
 .shot.flat{aspect-ratio:auto}
