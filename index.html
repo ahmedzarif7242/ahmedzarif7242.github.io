@@ -3,362 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ahmed Zarif — Frontend Developer (Angular)</title>
 <meta name="description" content="Ahmed Zarif, frontend developer in Cairo. Angular 19 to 21 in production: an 11-module retail ERP and point-of-sale platform, two e-commerce storefronts, and a QR ordering and loyalty app.">
+<meta name="author" content="Ahmed Zarif">
+<meta name="theme-color" content="#2A2750">
+<script>(function(){try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}})();</script>
 <link rel="canonical" href="https://ahmedzarif7242.github.io/">
-<meta name="theme-color" content="#FAF8F4">
-<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ahmed Zarif — Frontend Developer (Angular)">
+<meta property="og:title" content="Ahmed Zarif — Frontend Developer &amp; Angular Specialist">
 <meta property="og:description" content="Angular developer in Cairo. An 11-module retail ERP and POS platform, two e-commerce storefronts, and a QR ordering and loyalty app, all in production.">
 <meta property="og:url" content="https://ahmedzarif7242.github.io/">
 <meta property="og:image" content="https://ahmedzarif7242.github.io/img/og.jpg">
+<meta property="og:image:secure_url" content="https://ahmedzarif7242.github.io/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ahmed Zarif - Frontend Developer, Angular">
+<meta property="og:site_name" content="Ahmed Zarif">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:image" content="https://ahmedzarif7242.github.io/img/og.jpg">
+<meta name="twitter:title" content="Ahmed Zarif - Frontend Developer &amp; Angular Specialist">
+<meta name="twitter:description" content="Angular developer in Cairo. An 11-module retail ERP and POS platform, two e-commerce storefronts, and a QR ordering and loyalty app.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="img/logo.png">
-<style>
-:root{
-  color-scheme:light;
-  --bg:#FAF8F4; --panel:#FFFFFF; --shot-bg:#FFFFFF;
-  --ink:#1B1712; --body:#2A251E; --muted:#5A5346; --meta:#6E6656; --label:#6B6252;
-  --rule:#E6DFD2; --shot-border:#E2DBCC; --dash:#B5AC9A;
-  --accent:#0F4BB5; --accent-soft:rgba(15,75,181,.28); --accent-wash:rgba(15,75,181,.07);
-  --ui:#F3EFE7; --ui-border:#DCD5C6; --ui-hover:#EBE5D9;
-  --shadow:0 20px 60px rgba(24,20,14,.16);
-}
-[data-theme="dark"]{
-  color-scheme:dark;
-  --bg:#0F1115; --panel:#14171C; --shot-bg:#151A21;
-  --ink:#E7E6E3; --body:#D6D5D1; --muted:#A6ABB3; --meta:#8A9099; --label:#8A9099;
-  --rule:#23272E; --shot-border:#2A2F37; --dash:#4A5058;
-  --accent:#8FB4F0; --accent-soft:rgba(143,180,240,.38); --accent-wash:rgba(143,180,240,.08);
-  --ui:#171B21; --ui-border:#2A2F37; --ui-hover:#1E242B;
-  --shadow:0 20px 60px rgba(0,0,0,.55);
-}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0;background:var(--bg);color:var(--body);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
-  transition:background-color .25s ease,color .25s ease;
-}
-a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
-a:hover{border-bottom-color:var(--accent)}
-a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.wrap{max-width:840px;margin:0 auto;padding:0 24px}
-img{max-width:100%;height:auto;display:block}
-
-/* scroll progress */
-#bar{position:fixed;top:0;left:0;right:0;height:2px;background:transparent;z-index:60;pointer-events:none}
-#bar i{display:block;height:100%;background:var(--accent);opacity:.85;transform:scaleX(0);transform-origin:0 50%}
-
-/* header */
-header{padding:26px 0 0}
-.topbar{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin:0 0 30px}
-.tbtn{
-  display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 11px;
-  background:transparent;border:1px solid var(--ui-border);border-radius:7px;
-  color:var(--muted);font:inherit;font-size:.8rem;letter-spacing:.02em;cursor:pointer;
-  transition:border-color .18s ease,color .18s ease,background-color .18s ease;
-}
-.tbtn:hover{color:var(--ink);border-color:var(--dash);background:var(--ui)}
-.tbtn svg{width:16px;height:16px;flex:none}
-.tbtn kbd{font:inherit;font-size:.72rem;color:var(--meta);border:1px solid var(--ui-border);border-radius:4px;padding:1px 5px;background:var(--ui)}
-.tbtn.icon{padding:0;width:34px;justify-content:center}
-[data-theme="light"] .i-sun{display:none}
-[data-theme="dark"] .i-moon{display:none}
-.identity{display:flex;align-items:center;gap:18px}
-.mark{width:68px;height:68px;flex:none;display:block}
-h1{font-size:clamp(2rem,5.4vw,2.7rem);line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:700;color:var(--ink)}
-.role{margin:10px 0 0;font-size:1.05rem;color:var(--muted);font-weight:600;letter-spacing:.01em}
-.lede{margin:22px 0 0;max-width:36em;font-size:1.08rem;color:var(--body)}
-.contact{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;font-size:.95rem;color:var(--muted)}
-.contact li{white-space:nowrap}
-nav{margin:34px 0 0;padding:14px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-nav ul{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none;font-size:.9rem;letter-spacing:.04em;text-transform:uppercase}
-nav a{color:var(--muted);border-bottom:none}
-nav a:hover{color:var(--ink)}
-
-/* sections */
-section{padding:54px 0 0}
-h2{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--label);margin:0 0 26px;font-weight:700}
-h2 span{color:var(--dash);margin-left:8px;letter-spacing:0}
-p{margin:0 0 14px}
-.note{color:var(--muted);font-size:.97rem;max-width:40em;margin:-12px 0 30px}
-
-/* work */
-.project{padding:0 0 34px;margin:0 0 34px;border-bottom:1px solid var(--rule)}
-.project:last-of-type{border-bottom:none;margin-bottom:0;padding-bottom:0}
-.project h3{margin:18px 0 4px;font-size:1.32rem;letter-spacing:-.01em;line-height:1.3;color:var(--ink)}
-.project .meta{margin:0 0 12px;font-size:.86rem;color:var(--meta);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.project ul{margin:0;padding:0 0 0 18px;list-style:none}
-.project li{position:relative;margin:0 0 7px;color:var(--body);font-size:.99rem}
-.project li::before{content:"";position:absolute;left:-16px;top:.62em;width:5px;height:1px;background:var(--dash)}
-.shot{border:1px solid var(--shot-border);border-radius:6px;overflow:hidden;background:var(--shot-bg)}
-.shot img{width:100%}
-.link{display:inline-block;margin-top:10px;font-size:.9rem}
-
-/* experience */
-.job{display:grid;grid-template-columns:1fr auto;gap:4px 20px;align-items:baseline}
-.job h3{margin:0;font-size:1.12rem;font-weight:700;color:var(--ink)}
-.job .where{margin:0;color:var(--muted);font-size:.95rem}
-.job .when{color:var(--meta);font-size:.9rem;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
-ul.plain{margin:14px 0 0;padding:0 0 0 18px;list-style:none}
-ul.plain li{position:relative;margin:0 0 7px;color:var(--body);font-size:.99rem}
-ul.plain li::before{content:"";position:absolute;left:-16px;top:.62em;width:5px;height:1px;background:var(--dash)}
-
-/* skills */
-.skills{display:grid;grid-template-columns:150px 1fr;gap:10px 24px;margin:0;font-size:.96rem}
-.skills dt{color:var(--meta);font-size:.86rem;letter-spacing:.04em;text-transform:uppercase;padding-top:2px}
-.skills dd{margin:0;color:var(--body)}
-
-/* education */
-.edu h3{margin:0;font-size:1.05rem;color:var(--ink)}
-.edu p{margin:6px 0 0;color:var(--muted);font-size:.96rem}
-
-/* ---------- command palette ---------- */
-#pal{position:fixed;inset:0;z-index:80;display:flex;justify-content:center;align-items:flex-start;padding:14vh 16px 16px;background:rgba(12,10,8,.42);backdrop-filter:blur(3px)}
-#pal[hidden]{display:none}
-.pal-box{width:100%;max-width:520px;background:var(--panel);border:1px solid var(--ui-border);border-radius:10px;box-shadow:var(--shadow);overflow:hidden}
-.pal-box input{width:100%;height:50px;padding:0 16px;font:inherit;font-size:1rem;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule);outline:none}
-.pal-box input::placeholder{color:var(--meta)}
-.pal-list{margin:0;padding:6px;list-style:none;max-height:min(52vh,340px);overflow-y:auto}
-.pal-list li{display:flex;align-items:baseline;gap:10px;padding:9px 11px;border-radius:6px;cursor:pointer;font-size:.92rem;color:var(--body)}
-.pal-list li[aria-selected="true"]{background:var(--accent-wash);color:var(--ink)}
-.pal-list li .t{flex:1;min-width:0}
-.pal-list li .h{color:var(--meta);font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:52%}
-.pal-empty{padding:14px 16px;color:var(--meta);font-size:.88rem}
-.pal-hint{margin:0;padding:9px 16px;border-top:1px solid var(--rule);font-size:.74rem;letter-spacing:.03em;color:var(--meta)}
-
-/* footer */
-footer{margin-top:64px;padding:30px 0 60px;border-top:1px solid var(--rule);color:var(--meta);font-size:.9rem;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
-footer a{color:var(--muted)}
-
-@media (max-width:620px){
-  body{font-size:16px}
-  header{padding-top:18px}
-  .topbar{margin-bottom:22px}
-  .tbtn kbd{display:none}
-  section{padding-top:42px}
-  .identity{gap:14px}
-  .mark{width:54px;height:54px}
-  .job{grid-template-columns:1fr}
-  .job .when{text-align:left}
-  .skills{grid-template-columns:1fr;gap:4px}
-  .skills dt{margin-top:12px}
-}
-
-/* ---------- motion ---------- */
-html{scroll-behavior:smooth}
-section{scroll-margin-top:28px}
-
-a{transition:border-bottom-color .18s ease,color .18s ease}
-nav a{transition:color .18s ease}
-.mark{transition:transform .35s cubic-bezier(.22,.61,.36,1)}
-.identity:hover .mark{transform:scale(1.05)}
-.shot{transition:border-color .3s ease}
-.shot img{transition:transform .45s cubic-bezier(.22,.61,.36,1)}
-.project:hover .shot{border-color:var(--dash)}
-.project:hover .shot img{transform:scale(1.012)}
-
-@media (prefers-reduced-motion: no-preference){
-  .identity,.lede,.contact,nav{animation:rise .6s cubic-bezier(.22,.61,.36,1) both}
-  .lede{animation-delay:.08s}
-  .contact{animation-delay:.16s}
-  nav{animation-delay:.22s}
-  @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-
-  @supports (animation-timeline: view()){
-    section > h2,.note,.project,.job,ul.plain,.skills,.edu,#contact > p{
-      animation:reveal linear both;
-      animation-timeline:view();
-      animation-range:entry 2% entry 38%;
-    }
-    @keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-  }
-}
-
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001ms !important;animation-delay:0ms !important;transition-duration:.001ms !important}
-  .identity:hover .mark,.project:hover .shot img{transform:none}
-}
-</style>
-</head>
-<body>
-<div id="bar" aria-hidden="true"><i></i></div>
-<div class="wrap">
-
-<header>
-  <div class="topbar">
-    <button class="tbtn" id="openPalette" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K">
-      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M13 13l3.5 3.5" stroke-linecap="round"/></svg>
-      <span>Jump to</span><kbd>Ctrl K</kbd>
-    </button>
-    <button class="tbtn icon" id="themeToggle" type="button" aria-pressed="false" aria-label="Switch to dark theme" title="Switch theme">
-      <svg class="i-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.7M10 16.1v1.7M2.2 10h1.7M16.1 10h1.7M4.5 4.5l1.2 1.2M14.3 14.3l1.2 1.2M15.5 4.5l-1.2 1.2M5.7 14.3l-1.2 1.2"/></svg>
-      <svg class="i-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15.6 12.3A6.4 6.4 0 0 1 7.7 4.4a6.4 6.4 0 1 0 7.9 7.9z"/></svg>
-    </button>
-  </div>
-  <div class="identity">
-    <img class="mark" src="img/logo-512.png" width="68" height="68" alt="">
-    <div>
-      <h1>Ahmed Zarif</h1>
-      <p class="role">Frontend Developer · Angular · TypeScript</p>
-    </div>
-  </div>
-  <p class="lede">I'm a frontend developer at Retailtec in Cairo. I build the Angular side of a point-of-sale and ERP platform with eleven modules, and the storefronts and ordering apps around it. Two-plus years in Angular 19 through 21.</p>
-  <ul class="contact">
-    <li><a href="mailto:ahmedzarif724@gmail.com">ahmedzarif724@gmail.com</a></li>
-    <li><a href="tel:+201100285282">+20 110 028 5282</a></li>
-    <li><a href="https://www.linkedin.com/in/ahmed-zarif-8432b324a/">LinkedIn</a></li>
-    <li><a href="https://github.com/ahmedzarif7242">GitHub</a></li>
-    <li><a href="Ahmed-Zarif-CV.pdf">CV (PDF)</a></li>
-  </ul>
-</header>
-
-<nav aria-label="Sections">
-  <ul>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<section id="work">
-  <h2>Selected work</h2>
-  <p class="note">Five products in production. Four are public. The point-of-sale platform runs inside retail stores, so there is no demo link.</p>
-
-  <article class="project">
-    <div class="shot"><img src="img/prism.jpg" width="1100" height="380" alt="Prism V2.5 point-of-sale screen showing a tender transaction with cash, card, online and Tamara payment options beside the order summary" loading="lazy"></div>
-    <h3>Prism V2.5 — retail ERP and point of sale</h3>
-    <p class="meta">Angular 21 (zoneless) · NgRx SignalStore · RxJS · PrimeNG · Tailwind CSS · Sentry</p>
-    <ul>
-      <li>Built eleven modules end to end: point of sale, transactions, inventory, transfers, receiving, invoicing, customers, employees, accounting, daily shift and item lookup.</li>
-      <li>Wrote the tender engine: split payments, cash, card, online and Tamara, discounts at item and ticket level, coupons, void items and kit selection.</li>
-      <li>Kept item search working off a cached barcode index and made requests offline-aware, for store networks that drop.</li>
-      <li>Cut average checkout time by 40% against the flow it replaced.</li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <div class="shot"><img src="img/samah.jpg" width="1100" height="700" alt="Samah Abaya storefront showing the category rail with models and the new arrivals section" loading="lazy"></div>
-    <h3>Samah Abaya — fashion storefront</h3>
-    <p class="meta">Angular 21 SSR · NgRx SignalStore · PrimeNG · Tailwind CSS · Swiper</p>
-    <ul>
-      <li>Built the storefront server-side rendered: brand pages, category browsing with attribute filters, product details, wishlist, search and filters.</li>
-      <li>Added a deposit at checkout. A part payment is validated against the order balance and the store minimum before the request reaches MyFatoorah.</li>
-      <li>Wrote the auth, language and offline-detection interceptors so they also run during server rendering, with Arabic and English and RTL throughout.</li>
-      <li>Put an Instagram-style reels rail on the homepage, with Cloudinary-hosted video lazy loaded.</li>
-    </ul>
-    <a class="link" href="https://samahabayas.com" rel="noopener">samahabayas.com</a>
-  </article>
-
-  <article class="project">
-    <div class="shot"><img src="img/meraki.jpg" width="1100" height="688" alt="Meraki QR Menu on a phone, showing the menu categories with product cards" loading="lazy"></div>
-    <h3>Meraki QR Menu — ordering and loyalty</h3>
-    <p class="meta">Angular 21 SSR · NgRx SignalStore · Tailwind CSS 4 · Vitest</p>
-    <ul>
-      <li>Built a QR ordering app for restaurants and coffee shops: menu, product options, multi-select add-ons, cart, checkout and order tracking.</li>
-      <li>Wrote the loyalty engine: points accrual, free-cup redemption, store credit as a payment method, unpaid orders and resume cart.</li>
-      <li>Added Apple Pay and dynamic tipping at checkout, shipped Arabic and English with RTL, and covered the core logic with Vitest.</li>
-      <li>Loaded category feeds in both directions with scroll sentinels, a global loading interceptor and per-profile allergen filtering.</li>
-    </ul>
-    <a class="link" href="https://qr.wasmpos.com" rel="noopener">qr.wasmpos.com</a>
-  </article>
-
-  <article class="project">
-    <div class="shot"><img src="img/bmask.jpg" width="1100" height="900" alt="BMask storefront showing category tiles, a protection-covers banner and a product grid" loading="lazy"></div>
-    <h3>BMask — Saudi e-commerce storefront</h3>
-    <p class="meta">Angular 18 · NgRx Signals · PrimeNG · Bootstrap 5 · ngx-translate</p>
-    <ul>
-      <li>Built the storefront for a Saudi mobile-accessories retailer: product, cart, wishlist, checkout, warranty activation by IMEI and car-service booking.</li>
-      <li>Integrated Tamara, Tabby, Mada and Apple Pay at checkout.</li>
-      <li>Made the layout responsive and reworked the UX; engagement rose 25% across mobile and desktop.</li>
-    </ul>
-    <a class="link" href="https://bmask.com" rel="noopener">bmask.com</a>
-  </article>
-
-  <article class="project">
-    <div class="shot"><img src="img/retail.jpg" width="1100" height="950" alt="Retailtec corporate website homepage with the company's retail platform section and client logos" loading="lazy"></div>
-    <h3>Retailtec — company website</h3>
-    <p class="meta">Angular · responsive design · SEO · accessibility</p>
-    <ul>
-      <li>Designed and built the company's site: responsive, accessible, and quick to load on a phone.</li>
-      <li>It carries the company's record: 20+ years, 850+ implementations, 5,000+ customers and 7,000+ delivered projects.</li>
-    </ul>
-    <a class="link" href="https://retail-tec.com" rel="noopener">retail-tec.com</a>
-  </article>
-</section>
-
-<section id="experience">
-  <h2>Experience</h2>
-  <div class="job">
-    <h3>Frontend Developer — Retailtec</h3>
-    <p class="when">2024 — present</p>
-    <p class="where">Cairo, Egypt</p>
-  </div>
-  <ul class="plain">
-    <li>Worked across five live products: the eleven-module retail ERP and POS platform, two e-commerce storefronts, a QR ordering and loyalty app, and the company website.</li>
-    <li>Work in Angular 19 to 21: standalone components, signals, NgRx SignalStore, RxJS and TypeScript, with REST APIs behind HTTP interceptors.</li>
-    <li>Moved legacy components onto a modular structure. Worked in an Agile team with Git Flow, code review and Sentry monitoring.</li>
-  </ul>
-</section>
-
-
-<section id="skills">
-  <h2>Skills</h2>
-  <dl class="skills">
-    <dt>Languages</dt>
-    <dd>TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS/Sass</dd>
-    <dt>Angular</dt>
-    <dd>Angular 19 to 21: standalone components, signals, zoneless change detection, server-side rendering, RxJS, NgRx SignalStore, router, HTTP interceptors, guards, lazy loading</dd>
-    <dt>UI</dt>
-    <dd>PrimeNG, Tailwind CSS, Bootstrap 5, responsive design, Arabic and English with RTL, accessibility</dd>
-    <dt>Quality</dt>
-    <dd>Vitest, Jasmine/Karma, ESLint, Prettier, Sentry</dd>
-    <dt>Workflow</dt>
-    <dd>Git, GitHub, Git Flow, code review, REST API integration, Firebase, Agile/Scrum</dd>
-  </dl>
-</section>
-
-<section id="education">
-  <h2>Education</h2>
-  <div class="edu">
-    <h3>BSc Computer Science — El-Shorouk Academy, Cairo</h3>
-    <p>2018 — 2022. Graduation project: a sign-language-to-text system that read hand gestures from a webcam and turned them into words and sentences, built in Python.</p>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <p>I'm looking for a frontend role. Email or LinkedIn is the fastest way to reach me.</p>
-  <p>
-    <a href="mailto:ahmedzarif724@gmail.com">ahmedzarif724@gmail.com</a> ·
-    <a href="tel:+201100285282">+20 110 028 5282</a> ·
-    <a href="https://www.linkedin.com/in/ahmed-zarif-8432b324a/">LinkedIn</a> ·
-    <a href="https://github.com/ahmedzarif7242">GitHub</a>
-  </p>
-</section>
-
-<footer>
-  <span>Ahmed Zarif — Cairo, Egypt</span>
-  <span><a href="Ahmed-Zarif-CV.pdf">Download CV (PDF)</a></span>
-</footer>
-
-</div>
-
-<div id="pal" hidden>
-  <div class="pal-box" role="dialog" aria-modal="true" aria-label="Jump to a section">
-    <input id="palInput" type="text" role="combobox" aria-expanded="true" aria-controls="palList" aria-autocomplete="list" aria-label="Search sections and actions" placeholder="Jump to a section, open the CV…" autocomplete="off" spellcheck="false">
-    <ul class="pal-list" id="palList" role="listbox" aria-label="Results"></ul>
-    <p class="pal-hint" id="palHint">↑ ↓ to move · Enter to open · Esc to close</p>
-  </div>
-</div>
-
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>*{margin:0}img{max-width:100%}</style>
+<title>Ahmed Zarif — Frontend Developer</title>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -367,6 +35,7 @@ nav a{transition:color .18s ease}
   "jobTitle": "Frontend Developer",
   "description": "Angular frontend developer building retail point-of-sale, e-commerce and ordering software.",
   "url": "https://ahmedzarif7242.github.io/",
+  "image": "https://ahmedzarif7242.github.io/img/portrait.jpg",
   "email": "mailto:ahmedzarif724@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
   "worksFor": { "@type": "Organization", "name": "Retailtec", "url": "https://retail-tec.com" },
@@ -377,150 +46,1487 @@ nav a{transition:color .18s ease}
   "knowsAbout": ["Angular", "TypeScript", "NgRx SignalStore", "RxJS", "Point of sale", "E-commerce", "Server-side rendering"]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@700;800;900&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+
+<style>
+/* ============================================================
+   AURORA
+   Deep indigo ground, frosted cards, one spectrum
+   (violet → magenta → coral → amber → mint) used as edges,
+   headline fills and glows. Single visual world, painted
+   explicitly — no theme inversion.
+   ============================================================ */
+:root{
+  --bg:#3E3B6B; --bg-2:#332F5C; --bg-3:#2A2750;
+  --card:rgba(255,255,255,.92); --card-2:rgba(255,255,255,.82);
+  --ink:#1B1A2E; --ink-2:#4C4966; --muted:#78749A;
+  --on-dark:#EDEBFA; --on-dark-2:#B6B1D8; --on-dark-3:#8A85B4;
+  --rule:rgba(255,255,255,.16); --rule-ink:rgba(27,26,46,.10);
+
+  --g1:#7C4DFF;  /* violet  */
+  --g2:#E040FB;  /* magenta */
+  --g3:#FF5C8A;  /* coral   */
+  --g4:#FFC46B;  /* amber   */
+  --g5:#5BE3A8;  /* mint    */
+  --ok:#2BD97C;
+
+  --spectrum:linear-gradient(115deg,var(--g5) 0%,var(--g4) 22%,var(--g3) 48%,var(--g2) 74%,var(--g1) 100%);
+  --hot:linear-gradient(92deg,var(--g1) 0%,var(--g2) 45%,var(--g3) 100%);
+
+  --disp:"Chivo","Instrument Sans",-apple-system,"Segoe UI",sans-serif;
+  --sans:"Instrument Sans",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Consolas,monospace;
+  --pad:clamp(1.15rem,5vw,3.25rem);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --r:22px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{
+  margin:0;color:var(--on-dark);
+  font-family:var(--sans);font-size:16.5px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(900px 600px at 12% -5%, rgba(124,77,255,.34), transparent 62%),
+    radial-gradient(760px 520px at 92% 8%, rgba(224,64,251,.24), transparent 60%),
+    radial-gradient(820px 620px at 70% 96%, rgba(91,227,168,.16), transparent 62%),
+    var(--bg);
+  background-attachment:fixed;
+}
+a{color:var(--g3);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--g2);outline-offset:4px}
+img{max-width:100%}
+.shell{max-width:70rem;margin:0 auto;padding:0 var(--pad)}
+
+/* a reusable gradient-edged frosted panel */
+.pane{
+  position:relative;border-radius:var(--r);
+  background:var(--card);color:var(--ink);
+  backdrop-filter:blur(14px) saturate(150%);
+  box-shadow:0 26px 60px -34px rgba(12,10,32,.75),0 2px 6px -2px rgba(12,10,32,.35);
+}
+.pane::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;
+  background:var(--spectrum);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  pointer-events:none;
+}
+
+/* ================= NAV ================= */
+.nav{
+  position:sticky;top:0;z-index:60;
+  background:rgba(42,39,80,.72);
+  backdrop-filter:blur(16px) saturate(160%);
+  border-bottom:1px solid var(--rule);
+}
+.nav .shell{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.25rem}
+.brand{
+  font-family:var(--disp);font-weight:900;font-size:1rem;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--on-dark);
+  display:flex;align-items:center;gap:.55rem;
+}
+.mark{width:1.75rem;height:1.75rem;flex:none;display:block}
+.foot .mark{width:2.1rem;height:2.1rem}
+.nav ul{display:flex;gap:0;list-style:none;margin:0;padding:0;position:relative}
+.drawer-foot{display:none}
+@media (max-width:44rem){ .drawer-foot{display:flex} }
+.nav a{
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--on-dark-2);
+  padding:.5rem .85rem;display:block;position:relative;
+  transition:color .2s var(--ease);
+}
+.nav a:hover{color:var(--on-dark)}
+.nav a.on{color:#fff}
+.nav .ink{
+  position:absolute;bottom:-1px;height:2px;width:0;background:var(--hot);
+  border-radius:2px;transition:transform .38s var(--ease),width .38s var(--ease);
+  transform-origin:left;pointer-events:none;
+}
+/* ---- hamburger + side drawer ---- */
+.burger{
+  display:none;width:2.6rem;height:2.6rem;flex:none;
+  border:1px solid var(--rule);border-radius:10px;background:rgba(255,255,255,.07);
+  cursor:pointer;padding:0;place-items:center;
+}
+.burger span{
+  display:block;width:1.05rem;height:2px;border-radius:2px;background:var(--on-dark);
+  margin:2.5px auto;transition:transform .28s var(--ease),opacity .2s var(--ease);
+}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(4.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-4.5px) rotate(-45deg)}
+
+@media (max-width:44rem){
+  /* backdrop-filter on .nav would trap position:fixed children inside it */
+  .nav{backdrop-filter:none;background:rgba(42,39,80,.97)}
+  .nav{z-index:130}
+  .nav .shell{height:4rem}
+  .burger{display:grid;position:relative;z-index:140}
+  .nav ul{
+    position:fixed;top:0;right:0;bottom:0;width:min(82vw,19rem);z-index:120;
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:1.4rem 1.4rem 1.6rem;
+    background:linear-gradient(165deg,#45416F 0%,#332F5E 55%,#272348 100%);
+    border-left:1px solid rgba(255,255,255,.14);
+    box-shadow:-30px 0 60px -30px rgba(0,0,0,.85);
+    transform:translateX(102%);transition:transform .34s var(--ease);
+    overflow-y:auto;
+  }
+  .nav ul::before{
+    content:"";display:block;height:3px;width:2.75rem;border-radius:2px;
+    background:var(--hot);margin:.5rem 0 1.6rem;flex:none;
+  }
+  .nav ul.open{transform:none}
+  .nav li{border-bottom:1px solid rgba(255,255,255,.09)}
+  .nav a{
+    padding:1.05rem .2rem;font-size:1.02rem;letter-spacing:.05em;
+    color:#fff;font-weight:600;font-family:var(--disp);text-transform:uppercase;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .nav a::after{
+    content:"→";font-family:var(--sans);font-size:.9rem;
+    color:rgba(255,255,255,.32);transition:transform .25s var(--ease),color .25s var(--ease);
+  }
+  .nav a:hover::after{color:#fff;transform:translateX(3px)}
+  .nav a.on{
+    background:var(--hot);-webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+  .nav a.on::after{-webkit-text-fill-color:initial;color:var(--g2)}
+  /* links slide in behind the panel */
+  .nav ul.open li{animation:slidein .42s var(--ease) both}
+  .nav ul.open li:nth-child(1){animation-delay:.08s}
+  .nav ul.open li:nth-child(2){animation-delay:.13s}
+  .nav ul.open li:nth-child(3){animation-delay:.18s}
+  .nav ul.open li:nth-child(4){animation-delay:.23s}
+  .nav ul.open li:nth-child(5){animation-delay:.3s}
+  @keyframes slidein{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+
+  .drawer-foot{
+    border-bottom:0!important;margin-top:auto;padding-top:1.4rem;
+    display:flex;flex-direction:column;gap:.75rem;align-items:flex-start;
+  }
+  .drawer-cv{
+    display:inline-block!important;padding:.72rem 1.2rem!important;border-radius:999px;
+    background:var(--hot);color:#fff!important;-webkit-text-fill-color:#fff!important;
+    font-family:var(--mono)!important;font-size:.72rem!important;letter-spacing:.12em!important;
+    font-weight:500!important;text-transform:uppercase;
+  }
+  .drawer-cv::after{content:""!important}
+  .drawer-mail{
+    padding:0!important;font-family:var(--mono)!important;font-size:.72rem!important;
+    letter-spacing:.02em!important;text-transform:none!important;font-weight:400!important;
+    color:rgba(255,255,255,.62)!important;-webkit-text-fill-color:rgba(255,255,255,.62)!important;
+    word-break:break-all;
+  }
+  .drawer-mail::after{content:""!important}
+  .nav .ink{display:none}
+  .scrim{
+    position:fixed;inset:0;z-index:110;background:rgba(14,11,32,.62);
+    opacity:0;pointer-events:none;transition:opacity .3s var(--ease);
+  }
+  .scrim.on{opacity:1;pointer-events:auto}
+}
+@media (min-width:44.0625rem){ .scrim{display:none} }
+@media (prefers-reduced-motion:reduce){
+  .nav ul,.burger span,.scrim{transition:none}
+}
+
+/* ================= SECTION FRAME ================= */
+section{padding:clamp(3.5rem,7.5vw,6.5rem) 0}
+.head{margin-bottom:clamp(2rem,4vw,3rem)}
+.eyebrow{
+  display:flex;align-items:center;gap:.7rem;
+  font-family:var(--mono);font-size:.68rem;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--on-dark-3);
+  margin:0 0 .85rem;
+}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--rule)}
+.h2{
+  font-family:var(--disp);font-weight:900;
+  font-size:clamp(1.85rem,5vw,3rem);line-height:1.04;
+  letter-spacing:-.035em;margin:0;text-transform:uppercase;
+  text-wrap:balance;color:var(--on-dark);
+}
+.h2 em{
+  font-style:normal;
+  background:var(--hot);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+
+.badge{
+  display:inline-block;border-radius:999px;
+  background:rgba(255,255,255,.10);border:1px solid var(--rule);
+  color:var(--on-dark);font-family:var(--mono);font-size:.72rem;font-weight:500;
+  letter-spacing:.04em;padding:.4rem .85rem;
+}
+
+.btn{
+  display:inline-block;border-radius:999px;
+  font-family:var(--mono);font-size:.74rem;font-weight:500;
+  letter-spacing:.13em;text-transform:uppercase;
+  padding:.85rem 1.5rem;border:1px solid var(--rule);color:var(--on-dark);
+  background:rgba(255,255,255,.07);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s var(--ease);
+}
+.btn:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.btn.fill{
+  border-color:transparent;color:#fff;background:var(--hot);
+  box-shadow:0 12px 30px -12px rgba(224,64,251,.65);
+}
+.btn.fill:hover{box-shadow:0 18px 40px -14px rgba(224,64,251,.8);transform:translateY(-2px)}
+.btn.ghost{display:inline-flex;align-items:center;gap:.5rem}
+.btn.ghost svg{width:.95rem;height:.95rem;flex:none}
+.foot-cv{margin:.9rem 0 0}
+.foot-cv a{
+  font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--on-dark);border-bottom:1.5px solid transparent;padding-bottom:2px;
+  background:var(--hot);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.foot-cv a:hover{border-bottom-color:var(--g2)}
+
+/* ---- CV preview ---- */
+.cvbox{
+  position:fixed;inset:0;z-index:210;display:grid;place-items:center;
+  padding:clamp(.6rem,3vw,2rem);
+  background:rgba(20,17,44,.88);backdrop-filter:blur(10px);
+  opacity:0;transition:opacity .28s var(--ease);
+}
+.cvbox[hidden]{display:none!important}
+.cvbox:not(.open){pointer-events:none}
+.cvbox.open{opacity:1;pointer-events:auto}
+.cv-panel{
+  width:min(920px,100%);height:min(88vh,100%);
+  display:flex;flex-direction:column;overflow:hidden;
+  border-radius:16px;background:var(--card);
+  box-shadow:0 40px 90px -40px rgba(0,0,0,.9);
+  transform:scale(.97);transition:transform .3s var(--ease);
+}
+.cvbox.open .cv-panel{transform:none}
+.cv-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem .9rem;border-bottom:1px solid var(--rule-ink);flex:none;
+  background:linear-gradient(92deg,rgba(124,77,255,.10),rgba(224,64,251,.08));
+}
+.cv-title{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.cv-acts{display:flex;align-items:center;gap:.5rem}
+.cv-dl,.cv-tab{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:.45rem .8rem;border-radius:999px;white-space:nowrap;
+}
+.cv-dl{background:var(--hot);color:#fff}
+.cv-tab{border:1px solid var(--rule-ink);color:var(--ink-2)}
+.cv-tab:hover{border-color:var(--g2);color:var(--ink)}
+.cv-x{
+  width:2rem;height:2rem;border-radius:50%;border:1px solid var(--rule-ink);
+  background:transparent;color:var(--ink);font-size:1.35rem;line-height:1;cursor:pointer;flex:none;
+  transition:background .2s var(--ease),transform .2s var(--ease);
+}
+.cv-x:hover{background:rgba(27,26,46,.08);transform:rotate(90deg)}
+.cv-frame{
+  flex:1;min-height:0;background:#DFDCEC;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  display:flex;flex-direction:column;align-items:center;gap:.7rem;padding:.7rem;
+}
+.cv-page{
+  width:100%;max-width:840px;height:auto;display:block;border-radius:6px;
+  box-shadow:0 6px 18px -8px rgba(20,17,44,.45);
+}
+@media (max-width:34rem){
+  .cv-title{display:none}
+  .cv-acts{width:100%;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){
+  .cvbox,.cv-panel,.cv-x{transition:none}
+  .cv-panel{transform:none}
+}
+
+/* ---- lightbox ---- */
+.shot{cursor:zoom-in}
+.lightbox{
+  position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:clamp(1rem,4vw,3rem);
+  background:rgba(20,17,44,.86);backdrop-filter:blur(10px);
+  opacity:0;transition:opacity .28s var(--ease);
+}
+/* a class beats the UA [hidden] rule, so close it explicitly */
+.lightbox[hidden]{display:none!important}
+.lightbox:not(.open){pointer-events:none}
+.lightbox.open{pointer-events:auto}
+.lightbox.open{opacity:1}
+.lightbox figure{
+  margin:0;max-width:min(1100px,100%);max-height:100%;
+  display:flex;flex-direction:column;gap:.85rem;min-height:0;
+}
+.lb-scroll{
+  overflow:auto;border-radius:14px;min-height:0;
+  box-shadow:0 40px 90px -40px rgba(0,0,0,.9);
+  scrollbar-width:thin;
+}
+.lightbox img,.lightbox video{
+  width:100%;height:auto;display:block;border-radius:14px;
+  transform:scale(.96);transition:transform .32s var(--ease);
+}
+.lightbox.open img,.lightbox.open video{transform:none}
+.lightbox video[hidden],.lightbox img[hidden]{display:none!important}
+.lightbox.tall .lb-scroll{max-height:82vh}
+.lightbox:not(.tall) img{max-height:78vh;object-fit:contain}
+.lightbox.open img{transform:none}
+.lightbox figcaption{
+  font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--on-dark-2);text-align:center;
+}
+.lb-close{
+  position:absolute;top:1rem;right:1.15rem;width:2.6rem;height:2.6rem;
+  border-radius:50%;border:1px solid var(--rule);background:rgba(255,255,255,.09);
+  color:#fff;font-size:1.6rem;line-height:1;cursor:pointer;
+  transition:background .2s var(--ease),transform .2s var(--ease);
+}
+.lb-close:hover{background:rgba(255,255,255,.2);transform:rotate(90deg)}
+@media (prefers-reduced-motion:reduce){
+  .lightbox,.lightbox img,.lb-close{transition:none}
+  .lightbox img{transform:none}
+}
+
+/* ================= HERO ================= */
+.hero{padding-top:clamp(3rem,6vw,5rem);padding-bottom:clamp(3rem,6vw,4.5rem)}
+.hero-grid{display:grid;grid-template-columns:1fr 19rem;gap:clamp(2rem,6vw,4.5rem);align-items:center}
+.hi{
+  font-family:var(--mono);font-size:.78rem;letter-spacing:.2em;
+  text-transform:uppercase;margin:0 0 1.1rem;
+  background:var(--hot);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.hero h1{
+  font-family:var(--disp);font-weight:900;
+  font-size:clamp(2.6rem,8.5vw,5rem);line-height:.94;
+  letter-spacing:-.045em;margin:0 0 1.15rem;text-transform:uppercase;
+  color:#fff;
+}
+.hero h1 .l{display:block;overflow:hidden}
+.hero h1 .l > span{display:block}
+.hero h1 .l:nth-child(2) > span{
+  background:var(--spectrum);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.hero .blurb{color:var(--on-dark-2);max-width:44ch;font-size:1.08rem;margin:1.3rem 0 1.9rem}
+.hero .acts{display:flex;flex-wrap:wrap;gap:.7rem}
+
+.portrait{position:relative;justify-self:center}
+.portrait img{
+  width:100%;height:auto;max-width:19rem;aspect-ratio:1;
+  border-radius:50%;display:block;object-fit:cover;position:relative;z-index:1;
+  border:3px solid rgba(255,255,255,.14);
+  box-shadow:0 30px 70px -30px rgba(12,10,32,.9);
+}
+.portrait::before{
+  content:"";position:absolute;inset:-14px;border-radius:50%;
+  background:var(--spectrum);filter:blur(22px);opacity:.55;z-index:0;
+}
+.portrait::after{
+  content:"";position:absolute;inset:-6px;border-radius:50%;
+  background:var(--spectrum);z-index:0;
+  -webkit-mask:radial-gradient(closest-side,transparent calc(100% - 3px),#000 calc(100% - 3px));
+  mask:radial-gradient(closest-side,transparent calc(100% - 3px),#000 calc(100% - 3px));
+}
+@media (max-width:54rem){
+  .hero-grid{grid-template-columns:1fr 11rem;gap:1.75rem;align-items:center}
+  .portrait img{max-width:11rem}
+  .portrait::before{inset:-9px;filter:blur(14px)}
+  .portrait::after{inset:-4px}
+}
+@media (max-width:34rem){
+  .hero-grid{grid-template-columns:1fr 7rem;gap:1rem}
+  .portrait img{max-width:7rem;border-width:2px}
+  .hero h1{font-size:clamp(2rem,10vw,2.9rem)}
+}
+
+/* ================= TICKER ================= */
+.ticker{
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  background:rgba(255,255,255,.05);overflow:hidden;padding:.9rem 0;
+}
+.ticker-track{display:flex;width:max-content;animation:slide 44s linear infinite}
+.ticker span{
+  font-family:var(--mono);font-size:.76rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--on-dark-2);
+  padding:0 1.4rem;white-space:nowrap;display:flex;align-items:center;gap:1.4rem;
+}
+.ticker span::after{content:"";width:.32rem;height:.32rem;background:var(--g3);border-radius:50%;flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+.ticker:hover .ticker-track{animation-play-state:paused}
+
+/* ================= WHAT I DO ================= */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  padding:2rem 1.6rem 2.1rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 34px 70px -34px rgba(12,10,32,.85)}
+.card .n{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;margin-bottom:.7rem;
+  background:var(--hot);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.card h3{font-family:var(--disp);font-weight:800;font-size:1.08rem;letter-spacing:-.01em;text-transform:uppercase;margin:0;color:var(--ink)}
+.card p{margin:0;font-size:.94rem;color:var(--ink-2)}
+@media (max-width:54rem){.cards3{grid-template-columns:1fr}}
+
+/* ================= ABOUT ================= */
+.about-grid{display:grid;grid-template-columns:20rem 1fr;gap:clamp(2rem,5vw,3.5rem);align-items:start}
+.term{
+  background:#221F44;border-radius:var(--r);overflow:hidden;
+  border:1px solid var(--rule);
+  box-shadow:0 26px 60px -34px rgba(12,10,32,.8);
+  font-family:var(--mono);font-size:.74rem;line-height:1.8;color:#A9A3D4;
+  padding:0 0 1rem;
+}
+.term .bar{display:flex;gap:.4rem;align-items:center;background:rgba(255,255,255,.06);padding:.6rem .8rem;border-bottom:1px solid var(--rule)}
+.term .bar i{width:.55rem;height:.55rem;border-radius:50%;background:rgba(255,255,255,.22);display:block}
+.term .bar span{margin-left:.5rem;font-size:.66rem;color:var(--on-dark-3);letter-spacing:.08em}
+.term .body{padding:.9rem 1rem 0}
+.term .l{white-space:pre-wrap;margin:0}
+.term .c{color:#8B6BFF}
+.term .y{color:#FFC46B}
+.term .g{color:#5BE3A8}
+.about{max-width:44rem}
+.about p{color:var(--on-dark-2);margin:0 0 1.05rem;max-width:66ch}
+.about p:last-of-type{margin-bottom:1.5rem}
+.about strong{color:#fff;font-weight:600}
+.checks{list-style:none;margin:1.6rem 0 0;padding:0;display:flex;flex-direction:column;gap:.8rem}
+.checks li{display:flex;gap:.8rem;align-items:flex-start}
+.checks svg{flex:none;width:1.1rem;height:1.1rem;color:var(--g5);margin-top:.28rem}
+.checks span{font-size:.95rem;color:var(--on-dark)}
+@media (max-width:56rem){.about-grid{grid-template-columns:1fr}.term{max-width:26rem}}
+
+/* ================= WORK ================= */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.proj{
+  display:flex;flex-direction:column;overflow:hidden;will-change:transform;
+  transition:box-shadow .35s var(--ease);
+}
+.proj:hover{box-shadow:0 34px 74px -34px rgba(12,10,32,.9)}
+.shot{aspect-ratio:16/10;background:#2A2750;border-bottom:1px solid var(--rule-ink);overflow:hidden;border-radius:var(--r) var(--r) 0 0}
+.shot img,.shot video{
+  width:100%;height:100%;object-fit:cover;object-position:top center;display:block;
+  transform:scale(1.01);transition:transform .7s var(--ease);
+}
+.shot.has-video{position:relative}
+.live-tag{
+  position:absolute;top:.7rem;left:.7rem;z-index:2;
+  display:inline-flex;align-items:center;gap:.4rem;
+  font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:.28rem .6rem;border-radius:999px;color:#fff;
+  background:rgba(20,17,44,.72);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.22);
+}
+.live-tag::before{
+  content:"";width:.38rem;height:.38rem;border-radius:50%;background:var(--g5);
+  box-shadow:0 0 8px 1px rgba(91,227,168,.8);
+}
+.proj:hover .shot img,.proj:hover .shot video{transform:scale(1.06)}
+.meat{padding:1.4rem 1.5rem 1.6rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.proj h3{font-family:var(--disp);font-weight:800;font-size:1.22rem;letter-spacing:-.02em;margin:0;color:var(--ink)}
+.kind{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0}
+.proj p{margin:.3rem 0 0;font-size:.93rem;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.85rem}
+.tags span{
+  font-family:var(--mono);font-size:.65rem;color:var(--ink-2);
+  border:1px solid var(--rule-ink);border-radius:999px;padding:.16rem .55rem;
+}
+.live{
+  font-family:var(--mono);font-size:.75rem;font-weight:600;margin-top:.55rem;
+  align-self:flex-start;position:relative;padding-bottom:2px;
+  background:var(--hot);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.live::before{content:"";position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:var(--hot);border-radius:2px;transform:scaleX(.3);transform-origin:left;transition:transform .35s var(--ease)}
+.proj:hover .live::before{transform:scaleX(1)}
+.proj.wide{grid-column:1/-1;display:grid;grid-template-columns:22rem 1fr;align-items:stretch}
+.proj.wide .shot{border-bottom:0;border-right:1px solid var(--rule-ink);aspect-ratio:auto;border-radius:var(--r) 0 0 var(--r)}
+@media (max-width:54rem){
+  .grid2{grid-template-columns:1fr}
+  .proj.wide{grid-template-columns:1fr}
+  .proj.wide .shot{border-right:0;border-bottom:1px solid var(--rule-ink);aspect-ratio:16/10;border-radius:var(--r) var(--r) 0 0}
+}
+
+/* ================= SKILLS ================= */
+.skills{margin:0;max-width:58rem}
+.srow{display:grid;grid-template-columns:10rem 1fr;gap:.35rem 2.2rem;padding:1.05rem 0;border-top:1px solid var(--rule)}
+.srow:first-child{border-top:1px solid var(--rule)}
+.srow dt{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
+  margin:0;padding-top:.2rem;
+  background:var(--hot);-webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.srow dd{margin:0;font-size:.96rem;color:var(--on-dark-2)}
+.srow dd b{color:#fff;font-weight:600}
+@media (max-width:46rem){.srow{grid-template-columns:1fr;gap:.25rem}}
+
+/* ================= CTA ================= */
+.cta .shell{
+  border-radius:calc(var(--r) + 6px);padding:clamp(2.25rem,5vw,3.5rem);
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,rgba(91,227,168,.20),rgba(255,196,107,.16) 28%,rgba(255,92,138,.20) 58%,rgba(124,77,255,.26));
+  border:1px solid var(--rule);
+  box-shadow:0 34px 80px -40px rgba(12,10,32,.9);
+  max-width:calc(70rem - var(--pad) * 2);
+}
+.cta h2{
+  font-family:var(--disp);font-weight:900;text-transform:uppercase;
+  font-size:clamp(1.6rem,4.6vw,2.9rem);letter-spacing:-.035em;line-height:1.04;
+  margin:0 0 2rem;max-width:19ch;color:#fff;
+}
+.cta h2 em{
+  font-style:normal;
+  background:linear-gradient(92deg,#FFD8A8,#FFB3C8 45%,#C9B6FF);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.cta .acts{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* ================= FOOTER ================= */
+footer{padding:clamp(2.75rem,6vw,4rem) 0;border-top:1px solid var(--rule)}
+.foot{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.foot .brand{margin-bottom:.75rem}
+.copy{font-family:var(--mono);font-size:.66rem;color:var(--on-dark-3);margin:1.1rem 0 0}
+.links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.85rem}
+.links li{display:flex;gap:.75rem;align-items:center}
+.links svg{flex:none;width:1.05rem;height:1.05rem;color:var(--g3)}
+.links a{font-family:var(--mono);font-size:.8rem;color:var(--on-dark-2);word-break:break-all;transition:color .2s var(--ease)}
+.links a:hover{color:#fff}
+@media (max-width:46rem){.foot{grid-template-columns:1fr}}
+
+/* ================= MOTION ================= */
+.rise{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rise.in{opacity:1;transform:none}
+.hero .hi,.hero .badge-wrap,.hero .blurb,.hero .acts,.portrait{
+  opacity:0;transform:translateY(24px);
+  animation:enter .85s var(--ease) forwards;
+}
+.hero h1 .l > span{transform:translateY(105%);animation:lift .9s var(--ease) forwards}
+.hero .hi{animation-delay:.05s}
+.hero h1 .l:nth-child(1) > span{animation-delay:.14s}
+.hero h1 .l:nth-child(2) > span{animation-delay:.24s}
+.hero .badge-wrap{animation-delay:.38s}
+.hero .blurb{animation-delay:.46s}
+.hero .acts{animation-delay:.54s}
+.portrait{animation-delay:.32s}
+@keyframes enter{to{opacity:1;transform:none}}
+@keyframes lift{to{transform:none}}
+
+/* ---- "email copied" notice ----
+   A mailto: link opens whatever mail app the machine has — and on a machine with none,
+   nothing happens at all. So the address is copied on every click and this says so. */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;z-index:200;
+  transform:translate(-50%,1rem);opacity:0;pointer-events:none;
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;
+  padding:.65rem 1rem;border-radius:999px;color:#fff;white-space:nowrap;max-width:calc(100vw - 2rem);
+  background:rgba(20,17,44,.92);backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.22);box-shadow:0 14px 40px rgba(0,0,0,.35);
+  transition:opacity .25s var(--ease),transform .25s var(--ease)
+}
+.toast::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--ok);flex:none;box-shadow:0 0 10px var(--ok)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast b{font-weight:500;color:var(--on-dark-2);overflow:hidden;text-overflow:ellipsis}
+
+@media (prefers-reduced-motion:reduce){
+  .shot video{animation:none}
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .rise{opacity:1;transform:none}
+  .hero .hi,.hero .badge-wrap,.hero .blurb,.hero .acts,.portrait,.hero h1 .l > span{opacity:1;transform:none}
+}
+
+/* ============================================================
+   ADDED: theme switch, jump-to palette, nav tools
+   The page as designed above is the dark "aurora" world and
+   stays the default. [data-theme="light"] is the same design
+   on a light ground; the visitor's choice is remembered.
+   ============================================================ */
+[data-theme="light"]{
+  --bg:#EFEDF8; --bg-2:#E7E4F3; --bg-3:#DFDBF0;
+  --card:rgba(255,255,255,.95); --card-2:rgba(255,255,255,.88);
+  --ink:#1B1A2E; --ink-2:#4C4966; --muted:#6C6890;
+  --on-dark:#1B1A2E; --on-dark-2:#4A4668; --on-dark-3:#6C6890;
+  --rule:rgba(27,26,46,.14); --rule-ink:rgba(27,26,46,.10);
+}
+[data-theme="light"] body{
+  background:
+    radial-gradient(900px 600px at 12% -5%, rgba(124,77,255,.20), transparent 62%),
+    radial-gradient(760px 520px at 92% 8%, rgba(224,64,251,.14), transparent 60%),
+    radial-gradient(820px 620px at 70% 96%, rgba(91,227,168,.14), transparent 62%),
+    var(--bg);
+}
+[data-theme="light"] .nav{background:rgba(255,255,255,.80)}
+[data-theme="light"] .nav a.on{color:var(--ink)}
+[data-theme="light"] .hero h1{color:var(--ink)}
+[data-theme="light"] .badge,
+[data-theme="light"] .btn{background:rgba(27,26,46,.05)}
+[data-theme="light"] .btn:hover{background:rgba(27,26,46,.10)}
+[data-theme="light"] .btn.fill{background:var(--hot);color:#fff}
+[data-theme="light"] .burger{background:rgba(27,26,46,.05)}
+[data-theme="light"] .ticker{background:rgba(255,255,255,.55)}
+[data-theme="light"] .about strong,
+[data-theme="light"] .srow dd b,
+[data-theme="light"] .links a:hover{color:var(--ink)}
+[data-theme="light"] .term .bar span{color:#8A85B4}
+[data-theme="light"] .shot{background:#E3DFF1}
+[data-theme="light"] .cta .shell{
+  background:linear-gradient(120deg,rgba(91,227,168,.22),rgba(255,196,107,.18) 28%,rgba(255,92,138,.20) 58%,rgba(124,77,255,.22));
+}
+[data-theme="light"] .cta h2{color:var(--ink)}
+[data-theme="light"] .portrait img{border-color:rgba(27,26,46,.10)}
+[data-theme="light"] .cvbox,
+[data-theme="light"] .lightbox{background:rgba(58,52,96,.55)}
+[data-theme="light"] .lb-close{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35)}
+@media (max-width:44rem){
+  [data-theme="light"] .nav{background:rgba(255,255,255,.97)}
+  [data-theme="light"] .nav ul{
+    background:linear-gradient(165deg,#FFFFFF 0%,#F3F0FC 55%,#E9E5F6 100%);
+    border-left:1px solid var(--rule);
+    box-shadow:-30px 0 60px -30px rgba(27,26,46,.35);
+  }
+  [data-theme="light"] .nav li{border-bottom:1px solid rgba(27,26,46,.10)}
+  [data-theme="light"] .nav a{color:var(--ink)}
+  [data-theme="light"] .nav a::after{color:rgba(27,26,46,.35)}
+  [data-theme="light"] .nav a:hover::after{color:var(--ink)}
+  [data-theme="light"] .drawer-mail{
+    color:rgba(27,26,46,.62)!important;-webkit-text-fill-color:rgba(27,26,46,.62)!important;
+  }
+  [data-theme="light"] .scrim{background:rgba(27,26,46,.45)}
+}
+
+/* ---- nav tools: jump + theme ---- */
+.navend{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.tool{
+  display:inline-flex;align-items:center;gap:.45rem;height:2.15rem;padding:0 .75rem;
+  border:1px solid var(--rule);border-radius:999px;background:rgba(255,255,255,.07);
+  color:var(--on-dark-2);font-family:var(--mono);font-size:.64rem;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;cursor:pointer;
+  transition:color .2s var(--ease),background .2s var(--ease),border-color .2s var(--ease);
+}
+.tool:hover{color:var(--on-dark);background:rgba(255,255,255,.14)}
+.tool svg{width:.95rem;height:.95rem;flex:none}
+.tool kbd{
+  font:inherit;font-size:.58rem;letter-spacing:.06em;color:var(--on-dark-3);
+  border:1px solid var(--rule);border-radius:4px;padding:1px 4px;
+}
+.tool.icon{width:2.15rem;padding:0;justify-content:center}
+[data-theme="light"] .tool{background:rgba(27,26,46,.05)}
+[data-theme="light"] .tool:hover{background:rgba(27,26,46,.10)}
+html[data-theme="dark"] .i-sun{display:none}
+html[data-theme="light"] .i-moon{display:none}
+html:not([data-theme]) .i-sun{display:none}
+@media (max-width:44rem){
+  .navend{gap:.4rem}
+  .tool kbd{display:none}
+  .tool{font-size:.6rem;padding:0 .6rem;letter-spacing:.08em}
+}
+@media (max-width:24rem){ .tool .lbl{display:none} }
+
+/* a screenshot that should keep its own shape (the POS screen is wide) */
+.shot.flat{aspect-ratio:auto}
+.shot.flat img{height:auto;object-fit:contain;transform:none}
+.proj:hover .shot.flat img{transform:none}
+
+/* ---- jump-to palette ---- */
+#pal{
+  position:fixed;inset:0;z-index:230;display:flex;justify-content:center;align-items:flex-start;
+  padding:12vh 1rem 1rem;background:rgba(20,17,44,.62);backdrop-filter:blur(8px);
+  opacity:0;transition:opacity .2s var(--ease);
+}
+#pal[hidden]{display:none!important}
+#pal.open{opacity:1}
+.pal-box{
+  position:relative;width:min(34rem,100%);overflow:hidden;border-radius:18px;
+  background:var(--card);color:var(--ink);
+  box-shadow:0 40px 90px -40px rgba(0,0,0,.85);
+}
+.pal-box::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;
+  background:var(--spectrum);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  pointer-events:none;z-index:1;
+}
+.pal-box input{
+  width:100%;height:3.2rem;padding:0 1.1rem;font:inherit;font-size:1rem;
+  color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--rule-ink);outline:none;
+}
+.pal-box input::placeholder{color:var(--muted)}
+.pal-list{margin:0;padding:.4rem;list-style:none;max-height:min(52vh,20rem);overflow-y:auto}
+.pal-list li{
+  display:flex;align-items:baseline;gap:.7rem;padding:.6rem .8rem;border-radius:10px;
+  cursor:pointer;font-size:.92rem;color:var(--ink-2);list-style:none;
+}
+.pal-list li[aria-selected="true"]{background:rgba(124,77,255,.12);color:var(--ink)}
+.pal-list li .t{flex:1;min-width:0}
+.pal-list li .h{
+  font-family:var(--mono);font-size:.68rem;color:var(--muted);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:52%;
+}
+.pal-empty{padding:.9rem 1rem;color:var(--muted);font-size:.86rem;cursor:default}
+.pal-hint{
+  margin:0;padding:.6rem 1rem;border-top:1px solid var(--rule-ink);
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.04em;color:var(--muted);
+}
+@media (max-width:34rem){ #pal{padding-top:8vh} }
+
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="shell">
+    <span class="brand"><img class="mark" src="img/logo.png" alt="" width="512" height="512">Ahmed Zarif</span>
+    <div class="navend">
+      <button class="tool" type="button" id="openPalette" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M13 13l3.5 3.5" stroke-linecap="round"/></svg>
+        <span class="lbl">Jump to</span><kbd>Ctrl K</kbd>
+      </button>
+      <button class="tool icon" type="button" id="themeToggle" aria-pressed="false" aria-label="Switch to light theme" title="Switch theme">
+        <svg class="i-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 2.2v1.7M10 16.1v1.7M2.2 10h1.7M16.1 10h1.7M4.5 4.5l1.2 1.2M14.3 14.3l1.2 1.2M15.5 4.5l-1.2 1.2M5.7 14.3l-1.2 1.2"/></svg>
+        <svg class="i-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M15.6 12.3A6.4 6.4 0 0 1 7.7 4.4a6.4 6.4 0 1 0 7.9 7.9z"/></svg>
+      </button>
+      <button class="burger" type="button" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul id="menu">
+      <li><a href="#home" class="on">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="drawer-foot">
+        <a class="drawer-cv" href="Ahmed-Zarif-CV.pdf" target="_blank" rel="noopener">View CV</a>
+        <a class="drawer-mail" href="mailto:ahmedzarif724@gmail.com">ahmedzarif724@gmail.com</a>
+      </li>
+      <span class="ink"></span>
+    </ul>
+  </div>
+</nav>
+<div class="scrim" id="scrim" hidden></div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="shell hero-grid">
+    <div>
+      <p class="hi">Frontend Developer &mdash; Cairo</p>
+      <h1>
+        <span class="l"><span>Ahmed</span></span>
+        <span class="l"><span>Zarif</span></span>
+      </h1>
+      <span class="badge-wrap"><span class="badge">Angular &middot; TypeScript &middot; POS &amp; Commerce</span></span>
+      <p class="blurb">
+        I'm a frontend developer at Retailtec in Cairo. I build the Angular side of a
+        point-of-sale and ERP platform with eleven modules, and the storefronts and
+        ordering apps around it. Two-plus years in Angular 19 through 21.
+      </p>
+      <div class="acts">
+        <a class="btn fill" href="#work">View My Work</a>
+        <a class="btn" href="#contact">Get In Touch</a>
+        <button class="btn ghost" type="button" id="cv-open">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          View CV
+        </button>
+      </div>
+    </div>
+
+    <div class="portrait">
+      <img src="img/portrait.jpg" alt="Ahmed Zarif" width="900" height="900">
+    </div>
+  </div>
+</section>
+
+<!-- ================= TICKER ================= -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Angular 21</span><span>Signals</span><span>Zoneless</span><span>NgZone</span><span>NgRx SignalStore</span><span>RxJS</span><span>TypeScript</span><span>SSR</span><span>Tamara</span><span>Tabby</span><span>Mada</span><span>MyFatoorah</span><span>STC Pay</span><span>Apple Pay</span><span>Vitest</span><span>Sentry</span><span>Tailwind</span><span>PrimeNG</span>
+    <span>Angular 21</span><span>Signals</span><span>Zoneless</span><span>NgZone</span><span>NgRx SignalStore</span><span>RxJS</span><span>TypeScript</span><span>SSR</span><span>Tamara</span><span>Tabby</span><span>Mada</span><span>MyFatoorah</span><span>STC Pay</span><span>Apple Pay</span><span>Vitest</span><span>Sentry</span><span>Tailwind</span><span>PrimeNG</span>
+  </div>
+</div>
+
+<!-- ================= WHAT I DO ================= -->
+<section id="services">
+  <div class="shell">
+    <div class="head rise">
+      <p class="eyebrow">What I do</p>
+      <h2 class="h2">Three things I'm <em>actually</em> good at</h2>
+    </div>
+    <div class="cards3 rise">
+
+      <article class="card pane">
+        <span class="n">01 / Engineering</span>
+        <h3>Frontend Engineering</h3>
+        <p>
+          Angular applications built to last &mdash; standalone components, signals,
+          zoneless change detection, server-side rendering. Component structure,
+          state and interceptors the next developer can follow.
+        </p>
+      </article>
+
+      <article class="card pane">
+        <span class="n">02 / Checkout</span>
+        <h3>POS &amp; Payments</h3>
+        <p>
+          Tender engines, split payments, discounts and coupons, wired to Tamara,
+          Tabby, Mada, MyFatoorah and Apple Pay &mdash; built to stay correct when the
+          cashier is moving faster than the network.
+        </p>
+      </article>
+
+      <article class="card pane">
+        <span class="n">03 / Commerce</span>
+        <h3>E-commerce &amp; SSR</h3>
+        <p>
+          Server-rendered storefronts that load fast and rank &mdash; catalogue, cart,
+          deposit-based checkout, loyalty, and full Arabic / English RTL from the
+          ground up.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="shell">
+    <div class="head rise">
+      <p class="eyebrow">About me</p>
+      <h2 class="h2">Two-plus years, <em>five</em> products in production</h2>
+    </div>
+    <div class="about-grid">
+
+      <div class="term rise" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span>ahmed@retailtec &mdash; prism</span></div>
+        <div class="body">
+<p class="l"><span class="c">$</span> ng version</p>
+<p class="l"><span class="g">Angular CLI: 21.0.5</span></p>
+<p class="l"><span class="g">Node: 22.14.0</span></p>
+<p class="l">&nbsp;</p>
+<p class="l"><span class="c">$</span> ls src/app/features | wc -l</p>
+<p class="l"><span class="y">11</span></p>
+<p class="l">&nbsp;</p>
+<p class="l"><span class="c">$</span> npm run build -- --configuration=production</p>
+<p class="l"><span class="g">&#10004; Building...</span></p>
+<p class="l"><span class="g">&#10004; Complete.</span></p>
+<p class="l">&nbsp;</p>
+<p class="l"><span class="c">$</span> <span class="c">&#9610;</span></p>
+        </div>
+      </div>
+
+      <div class="about rise">
+        <p>
+          I'm a Frontend Developer working in Angular, <strong>two-plus years</strong> in,
+          building enterprise applications across retail POS, e-commerce and digital
+          ordering.
+        </p>
+        <p>
+          At Retailtec I'm the frontend developer on <strong>Prism V2.5</strong>, a
+          web-based point-of-sale and ERP platform for retail operations, where I built
+          <strong>eleven modules</strong> end to end: point of sale, transactions,
+          inventory, transfers, receiving, invoicing, customers, employees, accounting,
+          daily shift and item lookup. The work I'm proudest of is the tender engine &mdash;
+          split payments, cash, card, online and Tamara, discounts at item and ticket
+          level, coupons, void items and kit selection &mdash; which cut average checkout
+          time by <strong>40%</strong> against the flow it replaced.
+        </p>
+        <p>
+          The rest is the layer under the features: <strong>Angular 19 through 21</strong>
+          with standalone components and signals, a reusable <strong>NgRx SignalStore</strong>
+          setup, HTTP interceptors for auth, caching and offline detection, and Sentry
+          monitoring. Item search runs off a cached barcode index, and requests stay
+          useful on store networks that drop.
+        </p>
+        <p>
+          Beyond the POS I've shipped four more products &mdash; the Samah Abaya storefront,
+          the Meraki QR menu and loyalty app, BMask, and the Retailtec company site. Each
+          one ships Arabic and English with RTL, which I treat as a first-class
+          requirement rather than an afterthought.
+        </p>
+
+        <ul class="checks">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Angular 19 to 21 &mdash; standalone, signals, zoneless, SSR</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>NgRx SignalStore, RxJS, interceptor chains &amp; caching</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Payment gateway integration &amp; Arabic / English RTL</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section id="work">
+  <div class="shell">
+    <div class="head rise">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="h2">Five products in <em>production</em></h2>
+    </div>
+    <div class="grid2">
+
+      <article class="proj pane rise">
+        <div class="shot flat" data-full="img/prism.jpg"><img src="img/prism.jpg" alt="Prism V2.5 point-of-sale screen showing a tender transaction with cash, card, online and Tamara payment options beside the order summary" loading="lazy" width="1100" height="380"></div>
+        <div class="meat">
+          <h3>Prism V2.5</h3>
+          <p class="kind">Retail ERP &amp; point of sale &middot; Frontend</p>
+          <p>
+            Eleven modules end to end, and a tender engine handling split payments,
+            cash, card, online and Tamara, with item- and ticket-level discounts,
+            coupons and void handling. Runs inside retail stores, so there is no
+            public demo.
+          </p>
+          <div class="tags"><span>Angular 21</span><span>Zoneless</span><span>SignalStore</span><span>PrimeNG</span><span>Sentry</span></div>
+        </div>
+      </article>
+
+      <article class="proj pane rise">
+        <div class="shot" data-full="img/full-samah.jpg"><img src="img/samah.jpg" alt="Samah Abaya storefront showing the category rail with models and the new arrivals section" loading="lazy" width="1200" height="750"></div>
+        <div class="meat">
+          <h3>Samah Abaya</h3>
+          <p class="kind">SSR fashion storefront &middot; Frontend</p>
+          <a class="live" href="https://samahabayas.com" target="_blank" rel="noopener">samahabayas.com</a>
+          <p>
+            Server-rendered storefront with attribute filtering, an Instagram-style
+            reels rail, and a deposit checkout that validates a part payment against
+            the order balance before MyFatoorah sees it.
+          </p>
+          <div class="tags"><span>Angular 21 SSR</span><span>SignalStore</span><span>Tailwind 4</span><span>MyFatoorah</span></div>
+        </div>
+      </article>
+
+      <article class="proj pane rise">
+        <div class="shot" data-full="img/full-meraki.jpg"><img src="img/meraki.jpg" alt="Meraki QR Menu on a phone, showing the menu categories with product cards" loading="lazy" width="1200" height="750"></div>
+        <div class="meat">
+          <h3>Meraki QR Menu</h3>
+          <p class="kind">QR ordering &amp; loyalty &middot; Frontend</p>
+          <a class="live" href="https://qr.wasmpos.com" target="_blank" rel="noopener">qr.wasmpos.com</a>
+          <p>
+            Scan, browse, order and track &mdash; backed by a loyalty engine with points
+            accrual, free-cup redemption and store credit as a tender, plus Apple Pay
+            and dynamic tipping at checkout.
+          </p>
+          <div class="tags"><span>Angular 21 SSR</span><span>SignalStore</span><span>Apple Pay</span><span>Vitest</span></div>
+        </div>
+      </article>
+
+      <article class="proj pane rise">
+        <div class="shot" data-full="img/full-bmask.jpg"><img src="img/bmask.jpg" alt="BMask storefront showing category tiles, a protection-covers banner and a product grid" loading="lazy" width="1200" height="750"></div>
+        <div class="meat">
+          <h3>BMask</h3>
+          <p class="kind">Saudi e-commerce &middot; Frontend</p>
+          <a class="live" href="https://bmask.com" target="_blank" rel="noopener">bmask.com</a>
+          <p>
+            Product, cart, wishlist and checkout against a REST API, plus warranty
+            activation by IMEI and car-service booking taken end to end, with Tamara,
+            Tabby, Mada and Apple Pay at checkout. Engagement up 25%.
+          </p>
+          <div class="tags"><span>Angular 18</span><span>NgRx Signals</span><span>PrimeNG</span><span>Bootstrap 5</span><span>i18n / RTL</span></div>
+        </div>
+      </article>
+
+      <article class="proj wide pane rise">
+        <div class="shot" data-full="img/full-retail.jpg"><img src="img/retail.jpg" alt="Retailtec corporate website homepage with the company's retail platform section and client logos" loading="lazy" width="1200" height="750"></div>
+        <div class="meat">
+          <h3>Retailtec Corporate Site</h3>
+          <p class="kind">Company website &middot; Frontend</p>
+          <a class="live" href="https://retail-tec.com" target="_blank" rel="noopener">retail-tec.com</a>
+          <p>
+            The company's own site: responsive, accessible, and quick on a phone. It
+            carries the record &mdash; 20+ years, 850+ implementations, 5,000+ customers
+            and 7,000+ delivered projects.
+          </p>
+          <div class="tags"><span>Angular</span><span>Responsive</span><span>SEO</span><span>Accessibility</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="shell">
+    <div class="head rise">
+      <p class="eyebrow">Skills</p>
+      <h2 class="h2">What I reach for</h2>
+    </div>
+    <dl class="skills rise">
+      <div class="srow"><dt>Core</dt><dd>TypeScript, JavaScript ES6+, HTML5, CSS3, <b>SCSS / Sass</b></dd></div>
+      <div class="srow"><dt>Angular</dt><dd><b>Angular 19 to 21</b>: standalone components, signals, zoneless change detection, SSR with Express, router, guards, lazy loading</dd></div>
+      <div class="srow"><dt>State &amp; data</dt><dd><b>NgRx SignalStore</b>, RxJS, HTTP interceptor chains, response caching, offline detection</dd></div>
+      <div class="srow"><dt>UI</dt><dd>PrimeNG, Tailwind CSS, Bootstrap 5, responsive design, accessibility, <b>Arabic / English RTL</b></dd></div>
+      <div class="srow"><dt>Payments</dt><dd><b>Tamara</b> (sandbox &amp; production), Tabby, Mada, MyFatoorah, <b>Apple Pay</b>, bank cards</dd></div>
+      <div class="srow"><dt>Quality</dt><dd>Vitest, Jasmine / Karma, <b>Sentry</b>, ESLint, Prettier</dd></div>
+      <div class="srow"><dt>Workflow</dt><dd>Git, GitHub, Git Flow, code review, REST APIs, Firebase, Agile / Scrum</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta">
+  <div class="shell">
+    <h2 class="rise">Building something where the frontend has to <em>hold up</em>?</h2>
+    <div class="acts rise">
+      <a class="btn fill" href="mailto:ahmedzarif724@gmail.com">Get In Touch</a>
+      <a class="btn" href="#work">View My Work</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="shell foot">
+    <div>
+      <span class="brand"><img class="mark" src="img/logo.png" alt="" width="512" height="512">Ahmed Zarif</span>
+      <span class="badge">Angular &middot; TypeScript &middot; POS &amp; Commerce</span>
+      <p class="foot-cv"><a href="Ahmed-Zarif-CV.pdf" download>Download CV (PDF)</a></p>
+      <p class="copy">&copy; 2026 Ahmed Zarif. Built by hand in Cairo.</p>
+    </div>
+    <ul class="links">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22 6 12 13 2 6"></polyline></svg>
+        <a href="mailto:ahmedzarif724@gmail.com">ahmedzarif724@gmail.com</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.08 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        <a href="tel:+201100285282">+20 110 028 5282</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05a4.2 4.2 0 0 1 3.75-2c4 0 4.75 2.6 4.75 6V21h-4v-5.5c0-1.3-.03-3-1.85-3s-2.15 1.44-2.15 2.9V21H9z"></path></svg>
+        <a href="https://www.linkedin.com/in/ahmed-zarif-8432b324a/" target="_blank" rel="noopener">linkedin.com/in/ahmed-zarif-8432b324a</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 12 .5z"></path></svg>
+        <a href="https://github.com/ahmedzarif7242" target="_blank" rel="noopener">github.com/ahmedzarif7242</a>
+      </li>
+    </ul>
+  </div>
+</footer>
+
+<div class="cvbox" id="cvbox" role="dialog" aria-modal="true" aria-label="Curriculum vitae" hidden>
+  <div class="cv-panel">
+    <header class="cv-bar">
+      <span class="cv-title">Ahmed Zarif &mdash; CV</span>
+      <span class="cv-acts">
+        <a class="cv-dl" href="Ahmed-Zarif-CV.pdf" download>Download PDF</a>
+        <a class="cv-tab" href="Ahmed-Zarif-CV.pdf" target="_blank" rel="noopener">Open in tab</a>
+        <button class="cv-x" type="button" aria-label="Close">&times;</button>
+      </span>
+    </header>
+    <div class="cv-frame" id="cv-frame">
+      <img class="cv-page" src="img/cv-p1.jpg" alt="CV page 1" width="981" height="1389" loading="lazy">
+      <img class="cv-page" src="img/cv-p2.jpg" alt="CV page 2" width="981" height="1389" loading="lazy">
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project screenshot" hidden>
+  <button class="lb-close" type="button" aria-label="Close">&times;</button>
+  <figure>
+    <div class="lb-scroll">
+      <img id="lb-img" src="" alt="">
+      <video id="lb-vid" controls loop muted playsinline hidden></video>
+    </div>
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+</div>
+
+<div id="pal" hidden>
+  <div class="pal-box" role="dialog" aria-modal="true" aria-label="Jump to a section">
+    <input id="palInput" type="text" role="combobox" aria-expanded="true" aria-controls="palList" aria-autocomplete="list" aria-label="Search sections and actions" placeholder="Jump to a section, open the CV&hellip;" autocomplete="off" spellcheck="false">
+    <ul class="pal-list" id="palList" role="listbox" aria-label="Results"></ul>
+    <p class="pal-hint" id="palHint">&#8593; &#8595; to move &middot; Enter to open &middot; Esc to close</p>
+  </div>
+</div>
+
 
 <script>
-(function(){
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- scroll reveals, staggered within each group ---- */
+  if (!reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target;
+        var sibs = Array.prototype.slice.call(el.parentNode.children).filter(function (n) {
+          return n.classList && n.classList.contains('rise');
+        });
+        var idx = Math.max(0, sibs.indexOf(el));
+        el.style.transitionDelay = Math.min(idx * 90, 360) + 'ms';
+        el.classList.add('in');
+        io.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    document.querySelectorAll('.rise').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.rise').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---- nav: sliding indicator + active section ---- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var ink = document.querySelector('.nav .ink');
+  function moveInk(a) {
+    if (!ink || !a) return;
+    ink.style.width = a.offsetWidth + 'px';
+    ink.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+  }
+  function setActive(a) {
+    links.forEach(function (l) { l.classList.remove('on'); });
+    a.classList.add('on');
+    moveInk(a);
+  }
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  requestAnimationFrame(function () { moveInk(document.querySelector('.nav a.on')); });
+  window.addEventListener('resize', function () { moveInk(document.querySelector('.nav a.on')); });
+
+  if ('IntersectionObserver' in window) {
+    var nav = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && map[e.target.id]) setActive(map[e.target.id]);
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['home', 'about', 'work', 'contact'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) nav.observe(el);
+    });
+  }
+
+  /* ---- respect reduced motion on the demo clip ---- */
+  if (reduce) {
+    document.querySelectorAll('.shot video').forEach(function (v) {
+      v.autoplay = false; v.removeAttribute('autoplay'); v.pause();
+    });
+  }
+
+  /* ---- mobile side drawer ---- */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  var scrim = document.getElementById('scrim');
+
+  function menuOpen() { return menu.classList.contains('open'); }
+  function setMenu(open) {
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.classList.toggle('open', open);
+    scrim.hidden = false;
+    scrim.classList.toggle('on', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (!open) setTimeout(function () { if (!menuOpen()) scrim.hidden = true; }, 340);
+  }
+
+  if (burger) {
+    burger.addEventListener('click', function () { setMenu(!menuOpen()); });
+    scrim.addEventListener('click', function () { setMenu(false); });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { if (menuOpen()) setMenu(false); });
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 704 && menuOpen()) setMenu(false);
+    });
+  }
+
+  /* ---- CV preview ---- */
+  var cvBox = document.getElementById('cvbox');
+  var cvFrame = document.getElementById('cv-frame');
+  var cvOpen = document.getElementById('cv-open');
+  var cvReturn = null;
+
+  function openCv() {
+    cvReturn = document.activeElement;
+    if (cvFrame) cvFrame.scrollTop = 0;
+    cvBox.hidden = false;
+    requestAnimationFrame(function () { cvBox.classList.add('open'); });
+    document.body.style.overflow = 'hidden';
+    cvBox.querySelector('.cv-x').focus();
+  }
+  function closeCv() {
+    cvBox.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(function () { cvBox.hidden = true; }, 280);
+    if (cvReturn) cvReturn.focus();
+  }
+  if (cvOpen) cvOpen.addEventListener('click', openCv);
+  cvBox.addEventListener('click', function (e) {
+    if (e.target === cvBox || e.target.classList.contains('cv-x')) closeCv();
+  });
+
+  /* ---- click a screenshot to see it full size ---- */
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCap = document.getElementById('lb-cap');
+  var lastFocus = null;
+
+  var lbVid = document.getElementById('lb-vid');
+
+  function openLb(img, caption, full, video) {
+    lastFocus = document.activeElement;
+    lb.classList.toggle('tall', !!full);
+    if (video) {
+      lbImg.hidden = true;
+      lbVid.hidden = false;
+      lbVid.src = video;
+      lbVid.play().catch(function () {});
+    } else {
+      lbVid.hidden = true;
+      lbVid.removeAttribute('src');
+      lbImg.hidden = false;
+      lbImg.src = full || (img && (img.currentSrc || img.src)) || '';
+    }
+    lbImg.alt = (img && img.alt) || '';
+    lbCap.textContent = caption;
+    lb.hidden = false;
+    requestAnimationFrame(function () { lb.classList.add('open'); });
+    document.body.style.overflow = 'hidden';
+    lb.querySelector('.lb-close').focus();
+  }
+  function closeLb() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    lbVid.pause();
+    setTimeout(function () {
+      lb.hidden = true; lbImg.src = ''; lbVid.removeAttribute('src');
+      lb.classList.remove('tall');
+    }, 280);
+    if (lastFocus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('.proj .shot').forEach(function (shot) {
+    var img = shot.querySelector('img');
+    var vid = shot.getAttribute('data-video');
+    var title = shot.parentNode.querySelector('h3');
+    if (!img && !vid) return;
+    shot.setAttribute('tabindex', '0');
+    shot.setAttribute('role', 'button');
+    shot.setAttribute('aria-label', 'View ' + (title ? title.textContent : 'screenshot') + ' full size');
+    var full = shot.getAttribute('data-full');
+    var cap = (title ? title.textContent : '') + (vid ? ' — live demo' : full ? ' — full page' : '');
+    shot.addEventListener('click', function () { openLb(img, cap, full, vid); });
+    shot.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLb(img, cap, full, vid); }
+    });
+  });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target.classList.contains('lb-close')) closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (menuOpen()) setMenu(false);
+    else if (!cvBox.hidden) closeCv();
+    else if (!lb.hidden) closeLb();
+  });
+
+  /* ---- mailto: copy the address as well, and say so ----
+     The link still opens a mail app where there is one; where there is none the click
+     used to do nothing at all, which read as a broken button. */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(html) {
+    toast.innerHTML = html;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('on'); }, 2800);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy') ? resolve() : reject(); } catch (err) { reject(err); }
+      document.body.removeChild(ta);
+    });
+  }
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var email = a.getAttribute('href').slice(7).split('?')[0];
+      copyText(email).then(function () {
+        showToast('Email copied <b>' + email + '</b>');
+      }, function () {
+        showToast('Write to <b>' + email + '</b>');
+      });
+    });
+  });
+
+  /* ---- project cards: subtle pointer tilt ---- */
+  if (!reduce && window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.proj').forEach(function (card) {
+      var raf = null;
+      card.addEventListener('pointerenter', function () {
+        card.style.transition = 'box-shadow .35s, border-color .35s';
+      });
+      card.addEventListener('pointermove', function (ev) {
+        if (raf) return;
+        raf = requestAnimationFrame(function () {
+          raf = null;
+          var r = card.getBoundingClientRect();
+          var px = (ev.clientX - r.left) / r.width - 0.5;
+          var py = (ev.clientY - r.top) / r.height - 0.5;
+          card.style.transform =
+            'perspective(900px) rotateX(' + (-py * 3).toFixed(2) + 'deg) rotateY(' +
+            (px * 3).toFixed(2) + 'deg) translateY(-4px)';
+        });
+      });
+      card.addEventListener('pointerleave', function () {
+        card.style.transition = 'transform .5s cubic-bezier(.22,.61,.36,1), box-shadow .35s, border-color .35s';
+        card.style.transform = '';
+        setTimeout(function () { card.style.transition = ''; }, 520);
+      });
+    });
+  }
+})();
+</script>
+<script>
+(function () {
   "use strict";
-  var root=document.documentElement;
+  var root = document.documentElement;
 
   /* ---------- theme ---------- */
-  function setTheme(t,persist){
-    root.setAttribute("data-theme",t);
-    var b=document.getElementById("themeToggle");
-    if(b){
-      b.setAttribute("aria-pressed",t==="dark"?"true":"false");
-      b.setAttribute("aria-label",t==="dark"?"Switch to light theme":"Switch to dark theme");
+  function setTheme(t, persist) {
+    root.setAttribute("data-theme", t);
+    var b = document.getElementById("themeToggle");
+    if (b) {
+      b.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
+      b.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
     }
-    var m=document.querySelector('meta[name="theme-color"]');
-    if(m)m.setAttribute("content",t==="dark"?"#0F1115":"#FAF8F4");
-    if(persist){try{localStorage.setItem("theme",t);}catch(e){}}
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute("content", t === "dark" ? "#2A2750" : "#EFEDF8");
+    if (persist) { try { localStorage.setItem("theme", t); } catch (e) {} }
   }
-  function currentTheme(){return root.getAttribute("data-theme")==="dark"?"dark":"light";}
-  function savedTheme(){try{var v=localStorage.getItem("theme");return v==="dark"||v==="light"?v:null;}catch(e){return null;}}
-  setTheme(currentTheme(),false);
-  document.getElementById("themeToggle").addEventListener("click",function(){
-    setTheme(currentTheme()==="dark"?"light":"dark",true);
+  function currentTheme() { return root.getAttribute("data-theme") === "light" ? "light" : "dark"; }
+
+  setTheme(currentTheme(), false);
+  var tBtn = document.getElementById("themeToggle");
+  if (tBtn) tBtn.addEventListener("click", function () {
+    setTheme(currentTheme() === "dark" ? "light" : "dark", true);
   });
-  try{
-    var mqDark=window.matchMedia("(prefers-color-scheme: dark)");
-    var onScheme=function(e){if(!savedTheme())setTheme(e.matches?"dark":"light",false);};
-    if(mqDark.addEventListener)mqDark.addEventListener("change",onScheme);
-    else if(mqDark.addListener)mqDark.addListener(onScheme);
-  }catch(e){}
 
-  /* ---------- scroll progress ---------- */
-  var bar=document.getElementById("bar").firstElementChild, ticking=false;
-  function paintBar(){
-    var h=root.scrollHeight-window.innerHeight;
-    var y=window.pageYOffset||root.scrollTop||0;
-    var p=h>0?Math.min(1,Math.max(0,y/h)):0;
-    bar.style.transform="scaleX("+p.toFixed(4)+")";
-    ticking=false;
+  /* ---------- jump-to palette ---------- */
+  var pal = document.getElementById("pal"),
+      input = document.getElementById("palInput"),
+      list = document.getElementById("palList"),
+      hint = document.getElementById("palHint"),
+      opener = document.getElementById("openPalette"),
+      lastFocus = null, active = 0, view = [];
+
+  function go(sel) {
+    var el = document.querySelector(sel);
+    if (el) el.scrollIntoView({ block: "start" });
   }
-  window.addEventListener("scroll",function(){
-    if(!ticking){ticking=true;window.requestAnimationFrame(paintBar);}
-  },{passive:true});
-  window.addEventListener("resize",paintBar,{passive:true});
-  paintBar();
-
-  /* ---------- command palette ---------- */
-  var pal=document.getElementById("pal"),
-      input=document.getElementById("palInput"),
-      list=document.getElementById("palList"),
-      hint=document.getElementById("palHint"),
-      opener=document.getElementById("openPalette"),
-      lastFocus=null, active=0, view=[];
-
-  function go(sel){
-    var el=document.querySelector(sel);
-    if(el)el.scrollIntoView({block:"start"});
+  function openCv() {
+    var b = document.getElementById("cv-open");
+    if (b) b.click();
   }
-  function commands(){
-    var dark=currentTheme()==="dark";
+  function commands() {
+    var dark = currentTheme() === "dark";
     return [
-      {t:"Selected work",h:"Prism, Samah, Meraki, BMask, Retailtec",run:function(){go("#work");}},
-      {t:"Experience",h:"Retailtec · 2024 — present",run:function(){go("#experience");}},
-      {t:"Skills",h:"Angular, TypeScript, UI, quality",run:function(){go("#skills");}},
-      {t:"Education",h:"BSc Computer Science, 2018 — 2022",run:function(){go("#education");}},
-      {t:"Contact",h:"Email, phone, LinkedIn, GitHub",run:function(){go("#contact");}},
-      {t:"Open the CV",h:"PDF · 2 pages",run:function(){window.open("Ahmed-Zarif-CV.pdf","_blank","noopener");}},
-      {t:"Email me",h:"ahmedzarif724@gmail.com",run:function(){window.location.href="mailto:ahmedzarif724@gmail.com";}},
-      {t:"Copy my email address",h:"ahmedzarif724@gmail.com",run:copyEmail},
-      {t:dark?"Switch to light theme":"Switch to dark theme",h:"Light and dark",run:function(){setTheme(dark?"light":"dark",true);}}
+      { t: "Home", h: "Top of the page", run: function () { go("#home"); } },
+      { t: "What I do", h: "Engineering, checkout, commerce", run: function () { go("#services"); } },
+      { t: "About", h: "Two-plus years, five products", run: function () { go("#about"); } },
+      { t: "Selected work", h: "Prism, Samah, Meraki, BMask, Retailtec", run: function () { go("#work"); } },
+      { t: "Skills", h: "Angular, TypeScript, UI, quality", run: function () { go("#skills"); } },
+      { t: "Contact", h: "Email, phone, LinkedIn, GitHub", run: function () { go("#contact"); } },
+      { t: "Open the CV", h: "PDF \u00b7 2 pages", run: openCv },
+      { t: "Download the CV", h: "Ahmed-Zarif-CV.pdf", run: function () { window.location.href = "Ahmed-Zarif-CV.pdf"; } },
+      { t: "Email me", h: "ahmedzarif724@gmail.com", run: function () { window.location.href = "mailto:ahmedzarif724@gmail.com"; } },
+      { t: "Copy my email address", h: "ahmedzarif724@gmail.com", run: copyEmail },
+      { t: dark ? "Switch to light theme" : "Switch to dark theme", h: "Light and dark", run: function () { setTheme(dark ? "light" : "dark", true); } }
     ];
   }
-  function copyEmail(){
-    var done=function(ok){
-      hint.textContent=ok?"Email address copied.":"Copy blocked by the browser. Select it from the page instead.";
-      window.setTimeout(close,900);
+  function copyEmail() {
+    var done = function (ok) {
+      hint.textContent = ok ? "Email address copied." : "Copy blocked by the browser. Select it from the page instead.";
+      window.setTimeout(close, 900);
     };
-    try{
-      navigator.clipboard.writeText("ahmedzarif724@gmail.com").then(function(){done(true);},function(){done(false);});
-    }catch(e){done(false);}
+    try {
+      navigator.clipboard.writeText("ahmedzarif724@gmail.com").then(function () { done(true); }, function () { done(false); });
+    } catch (e) { done(false); }
   }
-  function render(){
-    var q=input.value.trim().toLowerCase();
-    view=commands().filter(function(c){
-      return !q||(c.t+" "+c.h).toLowerCase().indexOf(q)>-1;
+  function render() {
+    var q = input.value.trim().toLowerCase();
+    view = commands().filter(function (c) {
+      return !q || (c.t + " " + c.h).toLowerCase().indexOf(q) > -1;
     });
-    if(active>view.length-1)active=Math.max(0,view.length-1);
-    if(!view.length){
-      list.innerHTML='<li class="pal-empty" aria-disabled="true">Nothing matches that.</li>';
+    if (active > view.length - 1) active = Math.max(0, view.length - 1);
+    if (!view.length) {
+      list.innerHTML = '<li class="pal-empty" aria-disabled="true">Nothing matches that.</li>';
       return;
     }
-    list.innerHTML=view.map(function(c,i){
-      return '<li role="option" aria-selected="'+(i===active)+'" data-i="'+i+'"><span class="t">'+
-        c.t.replace(/[&<>]/g,function(m){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[m];})+
-        '</span><span class="h">'+c.h.replace(/[&<>]/g,function(m){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[m];})+'</span></li>';
+    list.innerHTML = view.map(function (c, i) {
+      return '<li role="option" aria-selected="' + (i === active) + '" data-i="' + i + '"><span class="t">' +
+        c.t.replace(/[&<>]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[m]; }) +
+        '</span><span class="h">' + c.h.replace(/[&<>]/g, function (m) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[m]; }) + '</span></li>';
     }).join("");
-    var cur=list.children[active];
-    if(cur&&cur.scrollIntoView)cur.scrollIntoView({block:"nearest"});
+    var cur = list.children[active];
+    if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest" });
   }
-  function open(){
-    lastFocus=document.activeElement;
-    pal.hidden=false;
-    document.body.style.overflow="hidden";
-    input.value="";active=0;render();
-    hint.textContent="↑ ↓ to move · Enter to open · Esc to close";
+  function openPal() {
+    lastFocus = document.activeElement;
+    pal.hidden = false;
+    document.body.style.overflow = "hidden";
+    input.value = ""; active = 0; render();
+    hint.textContent = "\u2191 \u2193 to move \u00b7 Enter to open \u00b7 Esc to close";
+    requestAnimationFrame(function () { pal.classList.add("open"); });
     input.focus();
   }
-  function close(){
-    pal.hidden=true;
-    document.body.style.overflow="";
-    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  function close() {
+    pal.classList.remove("open");
+    pal.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
-  function runAt(i){
-    var c=view[i];
-    if(!c)return;
+  function runAt(i) {
+    var c = view[i];
+    if (!c) return;
     close();
     c.run();
   }
-  opener.addEventListener("click",open);
-  pal.addEventListener("mousedown",function(e){if(e.target===pal)close();});
-  input.addEventListener("input",function(){active=0;render();});
-  list.addEventListener("mousemove",function(e){
-    var li=e.target.closest("li[data-i]");
-    if(li){var i=+li.getAttribute("data-i");if(i!==active){active=i;render();}}
+  if (opener) opener.addEventListener("click", openPal);
+  if (pal) pal.addEventListener("mousedown", function (e) { if (e.target === pal) close(); });
+  input.addEventListener("input", function () { active = 0; render(); });
+  list.addEventListener("mousemove", function (e) {
+    var li = e.target.closest("li[data-i]");
+    if (li) { var i = +li.getAttribute("data-i"); if (i !== active) { active = i; render(); } }
   });
-  list.addEventListener("click",function(e){
-    var li=e.target.closest("li[data-i]");
-    if(li)runAt(+li.getAttribute("data-i"));
+  list.addEventListener("click", function (e) {
+    var li = e.target.closest("li[data-i]");
+    if (li) runAt(+li.getAttribute("data-i"));
   });
-  document.addEventListener("keydown",function(e){
-    var k=e.key.toLowerCase();
-    if((e.metaKey||e.ctrlKey)&&k==="k"){
+  document.addEventListener("keydown", function (e) {
+    var k = e.key.toLowerCase();
+    if ((e.metaKey || e.ctrlKey) && k === "k") {
       e.preventDefault();
-      pal.hidden?open():close();
+      if (pal.hidden) openPal(); else close();
       return;
     }
-    if(pal.hidden)return;
-    if(k==="escape"){e.preventDefault();close();}
-    else if(k==="arrowdown"){e.preventDefault();active=Math.min(view.length-1,active+1);render();}
-    else if(k==="arrowup"){e.preventDefault();active=Math.max(0,active-1);render();}
-    else if(k==="enter"){e.preventDefault();runAt(active);}
-    else if(k==="tab"){e.preventDefault();input.focus();}
+    if (pal.hidden) return;
+    if (k === "escape") { e.preventDefault(); close(); }
+    else if (k === "arrowdown") { e.preventDefault(); active = Math.min(view.length - 1, active + 1); render(); }
+    else if (k === "arrowup") { e.preventDefault(); active = Math.max(0, active - 1); render(); }
+    else if (k === "enter") { e.preventDefault(); runAt(active); }
+    else if (k === "tab") { e.preventDefault(); input.focus(); }
   });
-
 })();
 </script>
 </body>
